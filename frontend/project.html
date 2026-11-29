@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskBoard - Project</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo"><a href="index.html">TaskBoard</a></h2>
+            <ul class="nav-links" id="nav-links"></ul>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="card project-header">
+            <h2 id="project-name">Loading...</h2>
+            <p id="project-desc"></p>
+
+            <h4>Members</h4>
+            <ul class="members-list" id="members-list"></ul>
+
+            <div id="owner-tools" style="display:none">
+                <input type="email" id="member-email" placeholder="Member ka email">
+                <button id="add-member-btn">Add Member</button>
+                <button id="delete-project-btn" class="remove-btn">Delete Project</button>
+            </div>
+        </section>
+
+        <section class="card" id="task-form">
+            <h3>Add a task</h3>
+            <input type="text" id="task-title" placeholder="Task title" maxlength="150">
+            <textarea id="task-desc" placeholder="Task description (optional)" maxlength="1000"></textarea>
+            <select id="task-assignee"></select>
+            <button id="create-task-btn">Add Task</button>
+        </section>
+
+        <section class="board">
+            <div class="column">
+                <h3>To Do</h3>
+                <div id="col-todo"></div>
+            </div>
+            <div class="column">
+                <h3>In Progress</h3>
+                <div id="col-doing"></div>
+            </div>
+            <div class="column">
+                <h3>Done</h3>
+                <div id="col-done"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="js/common.js"></script>
+    <script src="js/project.js"></script>
+</body>
+</html>
